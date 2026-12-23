@@ -11,7 +11,7 @@
     "dotenv": "^16.0.3",
     "flexsearch": "^0.7.31",
     "fs-extra": "^11.0.0",
-    "gatsby": "^5.0.0",
+    "gatsby": "^5.16.2",
     "gatsby-plugin-emotion": "^8.0.0",
     "gatsby-plugin-image": "^3.0.0",
     "gatsby-plugin-manifest": "^5.0.0",
@@ -48,7 +48,7 @@
     "jsdom": "^22.1.0",
     "lint-staged": "^14.0.0",
     "prettier": "^3.0.2",
-    "start-server-and-test": "^2.0.0",
+    "start-server-and-test": "^2.1.5",
     "vitest": "^0.34.1"
   },
   "keywords": [
