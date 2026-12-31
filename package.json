@@ -19,7 +19,7 @@
     "gatsby-source-filesystem": "^5.0.0",
     "gatsby-transformer-sharp": "^5.0.0",
     "graceful-fs": "^4.2.8",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "jsonld": "^8.2.0",
     "lodash.escaperegexp": "^4.1.2",
     "markdown-to-jsx": "^7.1.8",
